@@ -62,5 +62,3 @@ This project demonstrates deploying a Linux-based EC2 web server and securely co
 
 Internship-ready project for entry-level Cloud / DevOps roles.
 
-
-
